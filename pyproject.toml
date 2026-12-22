@@ -61,7 +61,7 @@ tests = [
     "mypy>=0.982",
 ]
 docs = [
-    "docutils==0.16",
+    "docutils==0.23.1",
     "numpydoc",
     "recommonmark",
     "sphinx>=3.4.0",
